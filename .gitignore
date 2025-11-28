@@ -1,0 +1,21 @@
+# Node modules folder (do NOT upload to GitHub)
+node_modules/
+
+# Build output (Vite build)
+dist/
+
+# Local environment files
+.env
+.env.local
+
+# VS Code settings (not needed for GitHub)
+.vscode/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# System files
+.DS_Store
+Thumbs.db
